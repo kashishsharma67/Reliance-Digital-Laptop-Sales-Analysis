@@ -59,6 +59,8 @@ See `04_Database_Design` for the ER diagram.
 - SQL business analysis
 - Interactive Power BI dashboard
 - Detailed project documentation
+## Power bi Dashboard
+![Executive Sales Overview](07_PowerBI_Dashboard/Dashboard_of_reliance.png)
 
 ## Team & Collaboration
 This project was completed collaboratively by a team. All team members contributed to the project independently while sharing ideas, discussing approaches, 
